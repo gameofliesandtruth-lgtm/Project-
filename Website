@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LPU All-in-One</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #0d1117;
+            color: white;
+        }
+
+        nav {
+            padding: 15px 25px;
+            background: #161b22;
+            border-bottom: 1px solid #30363d;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 70px 20px;
+        }
+
+        .hero h2 {
+            font-size: 2.5rem;
+        }
+
+        button {
+            margin-top: 20px;
+            padding: 10px 22px;
+            border: none;
+            background: #238636;
+            color: white;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 1rem;
+        }
+
+        .cards {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding: 40px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background: #161b22;
+            padding: 20px;
+            width: 250px;
+            border-radius: 10px;
+            border: 1px solid #30363d;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            border-color: #238636;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <h1>LPU All-in-One</h1>
+    </nav>
+
+    <section class="hero">
+        <h2>Everything you need in one place.</h2>
+        <p>Events • Updates • Templates • Resources</p>
+        <button onclick="showAlert()">Browse Resources</button>
+    </section>
+
+    <section class="cards">
+        <div class="card">
+            <h3>Events</h3>
+            <p>Latest campus events & announcements.</p>
+        </div>
+
+        <div class="card">
+            <h3>Templates</h3>
+            <p>Posters, banners & editable designs.</p>
+        </div>
+
+        <div class="card">
+            <h3>Certificates</h3>
+            <p>Auto-generated participant certificates.</p>
+        </div>
+    </section>
+
+    <script>
+        function showAlert() {
+            alert("Feature coming soon! 😎");
+        }
+    </script>
+
+</body>
+</html>
